@@ -1,0 +1,444 @@
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: white;
+}
+
+
+.featured-section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.featured-section h2 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 0 0 10px purple;
+  margin-bottom: 2rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px purple;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.product-card h3 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.product-card p {
+  color: #ccc;
+  margin-bottom: 0.3rem;
+}
+
+.product-card small {
+  color: #999;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.product-card span {
+  display: block;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.product-card button {
+  background-color: purple;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  background-color: #444;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-right input {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: none;
+}
+
+.login-btn {
+  background-color: purple;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+/* Cart Layout */
+.cart-container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.cart-items {
+  flex: 2;
+}
+
+.order-summary {
+  flex: 1;
+  background-color: #1f1f1f;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+/* Cart Items */
+.cart-item {
+  display: flex;
+  align-items: center;
+  background-color: #222;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 1rem;
+}
+
+.item-details h3 {
+  margin: 0;
+  color: #fff;
+}
+
+.item-details p {
+  color: #aaa;
+  margin: 0.5rem 0;
+}
+
+.price-qty {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.price-qty input {
+  width: 50px;
+  padding: 0.3rem;
+  border-radius: 4px;
+  border: none;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: red;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+/* Order Summary */
+.order-summary h2 {
+  margin-bottom: 1rem;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.total {
+  font-weight: bold;
+  color: #fff;
+  margin-top: 1rem;
+}
+
+.discount-code {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.discount-code input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: none;
+}
+
+.discount-code button {
+  background-color: purple;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.summary-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.checkout-btn,
+.continue-btn {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.checkout-btn {
+  background-color: purple;
+  color: white;
+}
+
+.continue-btn {
+  background-color: #333;
+  color: white;
+}
+/* Responsive Layout */
+@media (max-width: 1024px) {
+  header {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .nav-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .featured-section h2 {
+    font-size: 2rem;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .cart-container {
+    flex-direction: column;
+  }
+
+  .order-summary {
+    width: 100%;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item img {
+    margin-bottom: 1rem;
+    margin-right: 0;
+  }
+
+  .price-qty {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    font-size: 1.2rem;
+    padding: 0.4rem;
+  }
+
+  .featured-section {
+    padding: 2rem 1rem;
+  }
+
+  .product-card {
+    padding: 0.8rem;
+  }
+
+  .product-card img {
+    height: 160px;
+  }
+
+  .product-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .product-card button {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .order-summary h2 {
+    font-size: 1.2rem;
+  }
+
+  .summary-line {
+    font-size: 0.95rem;
+  }
+
+  .discount-code input,
+  .discount-code button {
+    font-size: 0.9rem;
+  }
+
+  .checkout-btn,
+  .continue-btn {
+    font-size: 0.95rem;
+    padding: 0.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .featured-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card img {
+    height: 140px;
+  }
+
+  .product-card h3 {
+    font-size: 1rem;
+  }
+
+  .product-card p,
+  .product-card small,
+  .product-card span {
+    font-size: 0.9rem;
+  }
+
+  .cart-item {
+    padding: 0.8rem;
+  }
+
+  .cart-item img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .item-details h3 {
+    font-size: 1rem;
+  }
+
+  .item-details p {
+    font-size: 0.9rem;
+  }
+
+  .price-qty input {
+    width: 40px;
+    font-size: 0.9rem;
+  }
+
+  .delete-btn {
+    font-size: 1rem;
+  }
+
+  .summary-line,
+  .total {
+    font-size: 0.9rem;
+  }
+
+  .discount-code input {
+    padding: 0.4rem;
+  }
+
+  .discount-code button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .checkout-btn,
+  .continue-btn {
+    font-size: 0.85rem;
+    padding: 0.5rem;
+  }
+}

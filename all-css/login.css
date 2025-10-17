@@ -1,0 +1,402 @@
+/* all-css/login.css */
+
+/* Apply box-sizing globally */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Page base */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000;         /* <-- pure black background */
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Header */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d0d0d;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #111;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo {
+  background-color: purple;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-name {
+  font-size: 1.1rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: purple;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-right input {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #111;
+  color: #fff;
+}
+
+/* Login button in header */
+.login-btn {
+  background-color: transparent;
+  border: 1px solid purple;
+  color: purple;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.login-btn:hover,
+.login-btn:focus {
+  background-color: purple;
+  color: #fff;
+}
+
+/* Login Form Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 160px); /* leave room for header/footer */
+  padding: 2rem 1rem;
+  background-color: transparent; /* page background already black */
+}
+
+/* Login Box */
+.login-box {
+  background-color: rgba(18, 18, 18, 0.95);
+  padding: 2rem;
+  border: 2px solid purple;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+}
+
+/* Heading */
+.login-box h2 {
+  margin: 0 0 1.25rem 0;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(128,0,128,0.25);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+/* Inputs */
+.login-box input[type="email"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 0.85rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #111;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.02);
+  transition: box-shadow 0.15s ease, transform 0.08s ease;
+}
+
+.login-box input:focus {
+  box-shadow: 0 0 0 3px rgba(128,0,128,0.12);
+  transform: translateY(-1px);
+}
+
+/* Remember row */
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+/* Primary login button */
+.login-button {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: purple;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: 0 6px 18px rgba(128, 0, 128, 0.12);
+}
+
+.login-button:hover,
+.login-button:focus {
+  background-color: #a020f0;
+  box-shadow: 0 10px 30px rgba(160,32,240,0.12);
+}
+
+/* Links block under form */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.links a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.links a:hover {
+  color: purple;
+}
+
+/* CREATE ACCOUNT button (styled as purple button) */
+.create-account {
+  display: inline-block;             /* make anchor look like a button */
+  background-color: purple;          /* purple button */
+  color: #fff;                       /* white text */
+  padding: 0.55rem 0.75rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.18s ease, transform 0.12s ease, box-shadow 0.18s ease;
+  box-shadow: 0 6px 18px rgba(128, 0, 128, 0.12);
+}
+
+.create-account:hover,
+.create-account:focus {
+  background-color: #a020f0;         /* slightly lighter on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(160,32,240,0.14);
+}
+
+/* Back to home link */
+.back-home {
+  display: inline-block;
+  margin-top: 0.6rem;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.back-home:hover {
+  color: #fff;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #000;
+  color: #fff;
+  padding: 2rem;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-logo {
+  flex: 1;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  flex: 2;
+}
+
+.footer-links h4 {
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.3rem;
+  color: #bbb;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  color: #aaa;
+}
+
+.social-icons span {
+  margin: 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .main-header {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .header-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .login-box {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .header-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .login-container {
+    padding: 1rem;
+    min-height: auto;
+  }
+
+  .login-box h2 {
+    font-size: 1.4rem;
+  }
+
+  .login-box input,
+  .login-button,
+  .create-account {
+    font-size: 1rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1rem;
+    padding: 0.4rem;
+  }
+
+  .brand-name {
+    font-size: 1rem;
+  }
+
+  .login-box {
+    padding: 1rem;
+  }
+
+  .login-box h2 {
+    font-size: 1.3rem;
+  }
+
+  .login-box input,
+  .login-button,
+  .create-account {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  .footer-links h4 {
+    font-size: 1rem;
+  }
+
+  .footer-links li {
+    font-size: 0.9rem;
+  }
+
+  .social-icons span {
+    font-size: 1rem;
+  }
+}

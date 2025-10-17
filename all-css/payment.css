@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: white;
+}
+
+/* Header */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d0d0d;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #222;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo {
+  background-color: purple;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-size: 1.2rem;
+}
+
+.brand-name {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: purple;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-right input {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.login-btn {
+  background-color: transparent;
+  border: 1px solid purple;
+  color: purple;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background-color: purple;
+  color: white;
+}
+
+/* Checkout Layout */
+.checkout-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.checkout-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: purple;
+}
+
+.checkout-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.payment-details,
+.order-summary {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.payment-details h3,
+.order-summary h3 {
+  margin-bottom: 1rem;
+  text-shadow: 0 0 10px purple;
+}
+
+.payment-details label {
+  display: block;
+  margin-bottom: 1rem;
+  color: #ccc;
+}
+
+.payment-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.back-btn,
+.continue-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.back-btn {
+  background-color: #333;
+  color: white;
+}
+
+.continue-btn {
+  background-color: purple;
+  color: white;
+}
+
+/* Order Summary */
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+}
+
+.summary-item.total {
+  font-weight: bold;
+  color: purple;
+}
+
+.secure-note {
+  margin-top: 1rem;
+  color: lightgreen;
+  font-size: 0.9rem;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #000;
+  color: white;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-logo {
+  flex: 1;
+}
+
+.footer-columns {
+  display: flex;
+  gap: 2rem;
+  flex: 2;
+}
+
+.footer-columns h4 {
+  margin-bottom: 0.5rem;
+}
+
+.footer-columns ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-columns li {
+  margin-bottom: 0.3rem;
+}
+.footer-bottom {
+  margin-top: 2rem;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
