@@ -2,7 +2,7 @@
 session_start();
 
 // --- Database connection ---
-$dbHost = 'localhost';
+$dbHost = 'agent6tech.infinityfreeapp.com';
 $dbName = 'connect_pro';
 $dbUser = 'root';
 $dbPass = '';
